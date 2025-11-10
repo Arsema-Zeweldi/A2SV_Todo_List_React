@@ -1,0 +1,96 @@
+.wrapper {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.items {
+  font-size: 20px;
+  font-weight: 500;
+  max-height: 500px;
+  overflow-y: auto;
+}
+.check-mark:hover {
+  cursor: pointer;
+  color: green;
+}
+.edit-pen:hover {
+  cursor: pointer;
+  color: blue;
+}
+.del-btn:hover {
+  cursor: pointer;
+  color: red;
+}
+
+.edit-input {
+  border: solid purple 2px;
+  border-radius: 50px;
+  background: transparent;
+  padding: 10px;
+  box-shadow: 1px 1px 50px -px red;
+  margin: 0 10px;
+  font-size: 15px;
+}
+
+button {
+  cursor: pointer;
+  background: transparent;
+  background-color: purple;
+  display: block;
+  margin: 20px;
+  width: 100px;
+  height: 40px;
+  font-size: 20px;
+  border-color: transparent;
+  border-radius: 12px;
+  color: pink;
+}
+button:hover {
+  background-color: rgb(102, 3, 102);
+}
+
+.add-input {
+  margin-top: 20px;
+  width: 100%;
+  height: 40px;
+  border-radius: 14px;
+  border-color: purple;
+  font-size: 20px;
+}
+
+li {
+  margin-bottom: 15px;
+  border: purple 2px solid;
+  padding: 20px;
+  border-radius: 10px;
+}
+.edit-del-btns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.tooltip-text {
+  visibility: hidden;
+  width: 100px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tooltip:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}
